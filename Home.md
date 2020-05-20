@@ -1,8 +1,8 @@
 # Welcome to the documentation wiki!
 ## Architecture Workgroup
 ### Meeting Minutes
-* May 20, 2020 Meeting
-* April 20, 2020 Meeting
+* [May 20, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/Meeting%20Minutes%2028%20May%2020.docx)
+* [April 20, 2020 Meeting ](https://github.com/opencybersecurityalliance/documentation/blob/master/Meeting%20Minutes%2028%20Apr%2020.docx)
 ### Working Documents
 * [AWG Powerpoint](https://github.com/opencybersecurityalliance/documentation/blob/master/OAC%20vision.pptx)
 * [Architecture picture (DRAWIO PNG)](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture-6.png)
