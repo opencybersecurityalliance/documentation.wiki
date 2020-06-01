@@ -8,4 +8,4 @@
 * [Architecture picture (DRAWIO PNG)](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture-6.png)
 ## PGB Workgroup
 ### Meeting Minutes
-* [PGM Meeting Minutes 052820](https://github.com/opencybersecurityalliance/documentation/blob/master/PGB%20Meeting%20052820.docx)
+* [PGB Meeting Minutes 052820](https://github.com/opencybersecurityalliance/documentation/blob/master/PGB%20Meeting%20052820.docx)
