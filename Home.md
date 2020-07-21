@@ -1,8 +1,9 @@
 # Welcome to the documentation wiki!
 ## Architecture Workgroup
 ### Meeting Minutes
-* [June 24, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/Meeting%20Minutes%2024%20June%2020.pdf)
-* [June 15, 2020 Meeting Updated]
+* [June 24, 2020 Meeting]
+(https://github.com/opencybersecurityalliance/documentation/blob/master/Meeting%20Minutes%2024%20June%2020.pdf)
+* [June 15, 2010 Meeting updated]
 (https://github.com/opencybersecurityalliance/documentation/blob/master/Meeting%20Minutes%2015%20June%2020.pdf)
 * [May 18, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/Meeting%20Minutes%2018%20May%2020.pdf)
 * [April 28, 2020 Meeting ](https://github.com/opencybersecurityalliance/documentation/blob/master/Meeting%20Minutes%2028%20Apr%2020.pdf)
