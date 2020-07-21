@@ -14,4 +14,4 @@
 * [PGB Meeting Minutes 052820](https://github.com/opencybersecurityalliance/documentation/blob/master/PGB%20Meeting%20052820.pdf)
 ## TSC
 ### Meeting Minutes
-
+* [TSC Meeting Minutes 20200721](https://github.com/opencybersecurityalliance/documentation/blob/master/TSC-meeting-20200721.pdf)
