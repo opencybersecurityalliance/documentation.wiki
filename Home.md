@@ -1,4 +1,8 @@
 # Welcome to the documentation wiki!
+## Project Documentation
+ * [STIX Shifter Developer Documentation](https://github.com/opencybersecurityalliance/stix-shifter/blob/master/adapter-guide/develop-stix-adapter.md)
+ * [OpenDXL Ontology Documentation](https://github.com/opencybersecurityalliance/opendxl-ontology/wiki)
+
 ## Architecture Workgroup
 ### Meeting Minutes
 * [June 24, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/Meeting%20Minutes%2024%20June%2020.pdf)
