@@ -5,7 +5,7 @@
 
 ## Architecture Workgroup
 ### Meeting Minutes
-* [September 10, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2010%20Sept%2020.docx)
+* [September 10, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2010%20Sept%2020.docx) [Recording (Password bSXfCJv7)](https://ibm.webex.com/recordingservice/sites/ibm/recording/playback/abbe56bab79d47d6890b4df8cb26419b)
 * [June 24, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/Meeting%20Minutes%2024%20June%2020.pdf)
 * [June 17, 2020 Meeting - updated minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/Meeting%20Minutes%2015%20June%2020%20updated.pdf)
 * [May 18, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/Meeting%20Minutes%2018%20May%2020.pdf)
