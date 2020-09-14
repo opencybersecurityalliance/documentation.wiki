@@ -8,7 +8,7 @@
 * [September 10, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2010%20Sept%2020.docx); [Recording (Password bSXfCJv7)](https://ibm.webex.com/recordingservice/sites/ibm/recording/playback/abbe56bab79d47d6890b4df8cb26419b)
 * [June 24, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/2020-06-24.pdf)
 * [June 17, 2020 Meeting - updated minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/2020-06-17%20v.%202.pdf)
-Previous meeting minutes can be found [in this folder](https://github.com/opencybersecurityalliance/documentation/tree/master/minutes/architecturewg-meetings)
+* Previous meeting minutes can be found [in this folder](https://github.com/opencybersecurityalliance/documentation/tree/master/minutes/architecturewg-meetings)
 ### Working Documents
 * [Current Reference Architecture Diagram](https://github.com/opencybersecurityalliance/documentation/blob/master/SACM_OCA_IACD.png)
 * [AWG Powerpoint](https://github.com/opencybersecurityalliance/documentation/blob/master/OAC%20vision.pptx)
