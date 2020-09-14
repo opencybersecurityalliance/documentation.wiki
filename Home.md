@@ -15,9 +15,9 @@
 * [Architecture picture (DRAWIO PNG)](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture-6.png)
 ## PGB Workgroup
 ### Meeting Minutes
-* [PGB Meeting Minutes 073020](https://github.com/opencybersecurityalliance/documentation/blob/master/PGP%20Meeting%2020200730.md)
-* [PGB Meeting Minutes 062520](https://github.com/opencybersecurityalliance/documentation/blob/master/PGB%20Meeting%20062520.pdf)
-* [PGB Meeting Minutes 052820](https://github.com/opencybersecurityalliance/documentation/blob/master/PGB%20Meeting%20052820.pdf)
+* [PGB Meeting Minutes 073020](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/pgb-meetings/2020-07-30.md)
+* [PGB Meeting Minutes 062520](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/pgb-meetings/2020-06-25.pdf)
+* [PGB Meeting Minutes 052820](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/pgb-meetings/2020-05-28.pdf)
 ## TSC
 ### Meeting Minutes
 * [TSC Meeting Minutes 20200721](https://github.com/opencybersecurityalliance/documentation/blob/master/TSC-meeting-20200721.pdf)
