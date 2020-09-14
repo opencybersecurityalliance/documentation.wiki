@@ -23,4 +23,4 @@
 * [TSC Meeting Minutes 20200721](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/tsc-meetings/TSC-meeting-20200721.pdf)
 ## Marketing Workgroup
 ### Meeting Minutes
-* [Marketing Meeting Minutes 20200903](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/tsc-meetings/TSC-meeting-20200721.pdf)
+* [Marketing Meeting Minutes 20200903](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/2020-09-03%20Marketing%20Meeting%20Minutes.pdf)
