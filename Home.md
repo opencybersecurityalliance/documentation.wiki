@@ -13,6 +13,8 @@
 * [Current Reference Architecture Diagram](https://github.com/opencybersecurityalliance/documentation/blob/master/SACM_OCA_IACD.png)
 * [AWG Powerpoint](https://github.com/opencybersecurityalliance/documentation/blob/master/OAC%20vision.pptx)
 * [Architecture picture (DRAWIO PNG)](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture-6.png)
+* [OpenC2 and OpenDXL Ontology Alignment ](https://github.com/opencybersecurityalliance/documentation/blob/master/2020-09-15%20OpenC2%20and%20OpenDXL%20Meeting%20Minutes.pdf)
+* [OpenC2 and OpenDXL 09-14-20 Meeting Notes](https://github.com/opencybersecurityalliance/documentation/blob/master/2020-09-15%20OpenC2%20and%20OpenDXL%20Meeting%20Minutes.pdf)
 ## PGB Workgroup
 ### Meeting Minutes
 * [PGB Meeting Minutes 073020](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/pgb-meetings/2020-07-30.md)
