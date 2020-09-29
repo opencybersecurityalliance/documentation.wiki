@@ -17,7 +17,7 @@
 * [OpenC2 and OpenDXL 09-14-20 Meeting Notes](https://github.com/opencybersecurityalliance/documentation/blob/master/2020-09-15%20OpenC2%20and%20OpenDXL%20Meeting%20Minutes.pdf)
 ## PGB Workgroup
 ### Meeting Minutes
-[PGM Meeting Minutes 092420](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/pgb-meetings/PGB%20Meeting%20092420.pdf)
+* [PGM Meeting Minutes 092420](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/pgb-meetings/PGB%20Meeting%20092420.pdf)
 * [PGB Meeting Minutes 073020](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/pgb-meetings/2020-07-30.md)
 * [PGB Meeting Minutes 062520](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/pgb-meetings/2020-06-25.pdf)
 * [PGB Meeting Minutes 052820](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/pgb-meetings/2020-05-28.pdf)
