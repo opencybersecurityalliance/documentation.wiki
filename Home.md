@@ -4,7 +4,7 @@
  * [OpenDXL Ontology Documentation](https://github.com/opencybersecurityalliance/opendxl-ontology/wiki)
 ## Endpoint, Vulnerability, Policy, Compliance Workgroup
  * [Meeting 1 Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/Endpoint%20Meeting%20100520.pdf)
- *[Presentation from first meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/OCA%20Workgroup%20Endpoint.pdf)
+ * [Presentation from first meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/OCA%20Workgroup%20Endpoint.pdf)
 ## Architecture Workgroup
 ### Meeting Minutes
 * [September 10, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/2020-09-10.pdf); [Recording (Password bSXfCJv7)](https://ibm.webex.com/recordingservice/sites/ibm/recording/playback/abbe56bab79d47d6890b4df8cb26419b)
