@@ -8,6 +8,7 @@
  * [Recording of the meeting (password 	Pun3ppai)](https://ibm.webex.com/recordingservice/sites/ibm/recording/playback/a8bf593724c8469081de50536308f0e6)
 ## Architecture Workgroup
 ### Meeting Minutes
+* [October 15, 2020 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2015%20October%2020.pdf)(https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/2020-09-10.pdf)
 * [September 10, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/2020-09-10.pdf); [Recording (Password bSXfCJv7)](https://ibm.webex.com/recordingservice/sites/ibm/recording/playback/abbe56bab79d47d6890b4df8cb26419b)
 * [June 24, 2020 Meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/2020-06-24.pdf)
 * [June 17, 2020 Meeting - updated minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/2020-06-17%20v.%202.pdf)
