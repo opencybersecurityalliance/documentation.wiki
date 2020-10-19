@@ -3,7 +3,7 @@
  * [STIX Shifter Developer Documentation](https://github.com/opencybersecurityalliance/stix-shifter/blob/master/adapter-guide/develop-stix-adapter.md)
  * [OpenDXL Ontology Documentation](https://github.com/opencybersecurityalliance/opendxl-ontology/wiki)
 ## Endpoint, Vulnerability, Policy, Compliance Workgroup
- * [Meeting 1 Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/Endpoint%20Meeting%20100520.pdf)
+ * [October 6, 2020 Meeting 1 Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/Endpoint%20Meeting%20100520.pdf)
  * [Presentation from first meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/OCA%20Workgroup%20Endpoint.pdf)
  * [Recording of the meeting (password 	Pun3ppai)](https://ibm.webex.com/recordingservice/sites/ibm/recording/playback/a8bf593724c8469081de50536308f0e6)
 ## Architecture Workgroup
