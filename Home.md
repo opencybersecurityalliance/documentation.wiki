@@ -17,11 +17,10 @@
 * [June 17, 2020 Meeting - updated minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/2020-06-17%20v.%202.pdf)
 * Previous meeting minutes can be found [in this folder](https://github.com/opencybersecurityalliance/documentation/tree/master/minutes/architecturewg-meetings)
 ### Working Documents
-* [Current Reference Architecture Diagram](https://github.com/opencybersecurityalliance/documentation/blob/master/SACM_OCA_IACD.png)
-* [AWG Powerpoint](https://github.com/opencybersecurityalliance/documentation/blob/master/OAC%20vision.pptx)
-* [Architecture picture (DRAWIO PNG)](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture-6.png)
-* [OpenC2 and OpenDXL Ontology Alignment Presentation](https://github.com/opencybersecurityalliance/documentation/blob/master/OC2-ODXL%20Structure.pdf)
-* [OpenC2 and OpenDXL 09-14-20 Meeting Notes](https://github.com/opencybersecurityalliance/documentation/blob/master/2020-09-15%20OpenC2%20and%20OpenDXL%20Meeting%20Minutes.pdf)
+* [Current Reference Architecture Diagram](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/SACM_OCA_IACD.png)
+* [Architecture picture (DRAWIO PNG)](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/SACM_OCA_IACD.drawio)
+* [OpenC2 and OpenDXL Ontology Alignment Presentation](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/OC2-ODXL%20Structure.pdf)
+* [OpenC2 and OpenDXL 09-14-20 Meeting Notes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/2020-09-15%20OpenC2%20and%20OpenDXL%20Meeting%20Minutes.pdf)
 ## PGB Workgroup
 ### Meeting Minutes
 * [PGB Meeting Minutes 102220](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/pgb-meetings/PGB%20Meeting%20102220.pdf)
