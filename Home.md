@@ -1,4 +1,5 @@
 # Welcome to the documentation wiki!
+See our issues for information on where we need help [Open Issues](https://github.com/opencybersecurityalliance/documentation/issues)
 ## Project Documentation
  * [STIX Shifter Developer Documentation](https://github.com/opencybersecurityalliance/stix-shifter/blob/master/adapter-guide/develop-stix-adapter.md)
  * [OpenDXL Ontology Documentation](https://github.com/opencybersecurityalliance/opendxl-ontology/wiki)
