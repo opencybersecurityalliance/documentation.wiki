@@ -5,4 +5,4 @@ This paper will describe the OCA architecture, its benefits and how it can help 
 ## OCA Architecture Workgroup
 This workgroup meets bi-weekly and is currently focused on developing technical diagrams (using the C4 diagram mythology).  We are looking for assistance in developing these diagrams that will show the interactions across the security components and how the OCA projects fit.  See our documentation GitHub [Documentation GitHub](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/SystemLandscapeMalwareOCA-16.svg).
 Work items include:
-### Expertise on SIEM, SOAR and Threat Intelligence.  We are working on Use Case 1 (malware detection and response), which is [OCA Use Cases](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/UseCases.md) 
+* Expertise on SIEM, SOAR and Threat Intelligence.  We are working on Use Case 1 (malware detection and response), which is [OCA Use Cases](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/UseCases.md) 
