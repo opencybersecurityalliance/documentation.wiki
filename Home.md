@@ -12,6 +12,7 @@ See our issues for information on where we need help [Open Issues](https://githu
  * [Recording of the meeting (password 	Pun3ppai)](https://ibm.webex.com/recordingservice/sites/ibm/recording/playback/a8bf593724c8469081de50536308f0e6)
 ## Architecture Workgroup
 ### Meeting Minutes
+* [September 23, 2021 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2024%20Sept%202021.pdf) [Meeting Recording](https://www.youtube.com/watch?v=qattNTM9BOg)
 * [August 26, 2021 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2026%20August%202021.pdf)  [Meeting Recording](https://www.youtube.com/watch?v=dqXj05QyCzY)
 * [July 29, 2021 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2029%20July%202021.pdf) [Meeting Recording](https://youtu.be/DVvOE5X8eVM)
 * [July 15, 2021 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2015%20July%202021.pdf) [Meeting Recording](https://youtu.be/Ab54UvctrWs)
