@@ -12,6 +12,7 @@ See our issues for information on where we need help [Open Issues](https://githu
  * [Recording of the meeting (password 	Pun3ppai)](https://ibm.webex.com/recordingservice/sites/ibm/recording/playback/a8bf593724c8469081de50536308f0e6)
 ## Architecture Workgroup
 ### Meeting Minutes
+* [November 18, 2021 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2018%20Nov%202021.pdf)  [Meeting Recording](https://youtu.be/Ms3mXZnlSMM)
 * [November 4, 2021 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/Meeting%20Minutes%204%20Nov%202021.pdf)  [Updated OCA to OpenC2 mapping document](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/OCA%20to%20OpenC2%20Mapping3.pdf)
 * [October 21, 2021 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2022%20Oct%202021.pdf) 
 [Meeting Recording](https://studio.youtube.com/video/LbKWEk6FNQs/edit)
