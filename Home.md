@@ -43,6 +43,7 @@ See our issues for information on where we need help [Open Issues](https://githu
 ### Working Documents
 * [Current Reference Architecture Diagram](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/SACM_OCA_IACD.png)
 * [Architecture picture (DRAWIO PNG)](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/SACM_OCA_IACD.drawio)
+* [OpenC2 and OCA meeting ](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/OpenC2%20OCA%20meeting%20minutes.pdf)
 * [OpenC2 and OpenDXL Ontology Alignment Presentation](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/OC2-ODXL%20Structure.pdf)
 * [OpenC2 and OpenDXL 09-14-20 Meeting Notes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/2020-09-15%20OpenC2%20and%20OpenDXL%20Meeting%20Minutes.pdf)
 ## PGB Workgroup
