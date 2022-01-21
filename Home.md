@@ -2,15 +2,10 @@
 See our issues for information on where we need help [Open Issues](https://github.com/opencybersecurityalliance/documentation/issues)
 ## Project Documentation
  * [STIX Shifter Developer Documentation](https://github.com/opencybersecurityalliance/stix-shifter/blob/master/adapter-guide/develop-stix-adapter.md)
- * [OpenDXL Ontology Documentation](https://github.com/opencybersecurityalliance/opendxl-ontology/wiki)
-## Endpoint, Vulnerability, Policy, Compliance Workgroup
- * [November 17. 2020 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/Endpoint%20Workgroup/Endpoint%20Meeting%20111720.pdf); [Meeting Recording (Password SmP4nCDu)](https://ibm.webex.com/recordingservice/sites/ibm/recording/playback/afec1439ac7f4c4bb25002fd8af2758e)
- * [October 27, 2020 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/Endpoint%20Workgroup/Endpoint%20Meeting%20102720.pdf)
- * [October 27, 2020 Meeting Recording (password 6Qv8wbwJ)](https://ibm.webex.com/recordingservice/sites/ibm/recording/playback/7d831fb993774de7a46242882a258cab)
- * [October 6, 2020 Meeting 1 Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/Endpoint%20Meeting%20100520.pdf)
- * [Presentation from first meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/OCA%20Workgroup%20Endpoint.pdf)
- * [Recording of the meeting (password 	Pun3ppai)](https://ibm.webex.com/recordingservice/sites/ibm/recording/playback/a8bf593724c8469081de50536308f0e6)
 ## Architecture Workgroup
+| Meeting Recording | Meeting Material|
+| --- | ----------- |
+| [Jan 20, 2022 Meeting Recording](https://studio.youtube.com/video/gcYf8YCdVts/edit) | [Presentation for the meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/OCA%20EDR%20Schema%20Extension%20-%20Challenges%20v%200.6.pptx) |
 ### Meeting Minutes
 * [December 9, 2021 Meeting Material](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/OCA%20EDR%20Schema%20Extension%20-%20Challenges%20v%200.4.pdf) [Meeting Recording](https://studio.youtube.com/video/YZxDZYkp7I8/edit)
 * [November 18, 2021 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2018%20Nov%202021.pdf)  [Meeting Recording](https://youtu.be/Ms3mXZnlSMM)
