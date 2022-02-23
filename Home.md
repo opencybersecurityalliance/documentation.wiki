@@ -6,6 +6,8 @@ See our issues for information on where we need help [Open Issues](https://githu
 | Meeting Recording | Meeting Material|
 | --- | ----------- |
 | [Jan 20, 2022 Meeting Recording](https://studio.youtube.com/video/gcYf8YCdVts/edit) | [Presentation for the meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/OCA%20EDR%20Schema%20Extension%20-%20Challenges%20v%200.6.pptx) |
+| [Feb 23, 2022 Meeting Recording](https://studio.youtube.com/video/pUU9zke6P5Q/edit)
+[Presentation for the meeting](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/OCA%20EDR%20Schema%20Extension%20-%20Challenges%20v%200.8.pdf) |
 ### Meeting Minutes
 * [December 9, 2021 Meeting Material](https://github.com/opencybersecurityalliance/documentation/blob/master/Architecture%20Documents/OCA%20EDR%20Schema%20Extension%20-%20Challenges%20v%200.4.pdf) [Meeting Recording](https://studio.youtube.com/video/YZxDZYkp7I8/edit)
 * [November 18, 2021 Meeting Minutes](https://github.com/opencybersecurityalliance/documentation/blob/master/minutes/architecturewg-meetings/Meeting%20Minutes%2018%20Nov%202021.pdf)  [Meeting Recording](https://youtu.be/Ms3mXZnlSMM)
